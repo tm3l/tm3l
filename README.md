@@ -12,6 +12,30 @@ I build at the boundary between customer environments and the systems that have 
 
 My background spans telecom, NOC operations, UCaaS/CCaaS, enterprise implementation, and global Professional Services. This public portfolio extends that field experience into APIs, reliability engineering, protocol evolution, incident intelligence, dependency risk, data systems, and applied AI.
 
+---
+
+## How I Work
+
+**Understand → Engineer → Ship → Improve**
+
+- **Understand** the customer environment, operating constraints, and actual failure modes.
+- **Engineer** explicit contracts, bounded interfaces, and observable system behavior.
+- **Ship** the smallest complete and testable vertical slice.
+- **Improve** the system by converting field evidence into reusable tooling, documentation, and controls.
+
+---
+
+## Engineering Principles
+
+- **Contracts before integration assumptions**: OpenAPI schemas and plain-text test suites define boundaries before code is written.
+- **Failure paths are part of the design**: Graceful degradation, circuit breakers, and two-way rollback migrations are mandatory.
+- **Tests and evidence outrank architecture claims**: Multi-language CI matrices and static CodeQL scans gate every change.
+- **Status, limitations, and unresolved decisions remain explicit**: Clear ADRs/PDRs document why decisions were made and their trade-offs.
+- **Zero-trust credential hygiene**: Authentication relies on system credential helpers and ephemeral secrets; zero credentials on disk.
+- **The handoff is part of the implementation**: Standardized Makefiles, health probes (`/healthz`), and reproducible container fixtures ensure anyone can run the systems locally.
+
+---
+
 > **Current portfolio status:** Public architecture and active implementation. Each repository publishes its architecture, implementation status, CI workflow, automated dependency updates, CodeQL analysis, testing strategy, and responsible-disclosure policy. The current acceptance target is tested, end-to-end vertical slices per repository.
 
 ---
@@ -43,28 +67,6 @@ Every repository in this showcase is continuously audited by an automated compli
 | **STD-008: Three-Tier API Contracts** | API Architecture | OpenAPI 3.1 specifications & git-native Bruno (`.bru`) smoke suites | ✅ **Pass** |
 | **STD-009: ADR Decision Lifecycle** | Governance | Formal context, consequence, and alternative decision records | ✅ **Pass** |
 | **STD-010: Reliability Postmortems** | Reliability | Blameless incident analysis & root-cause failure taxonomy | ✅ **Pass** |
-
----
-
-## How I Work
-
-**Understand → Engineer → Ship → Improve**
-
-- **Understand** the customer environment, operating constraints, and actual failure modes.
-- **Engineer** explicit contracts, bounded interfaces, and observable system behavior.
-- **Ship** the smallest complete and testable vertical slice.
-- **Improve** the system by converting field evidence into reusable tooling, documentation, and controls.
-
----
-
-## Engineering Principles
-
-- **Contracts before integration assumptions**: OpenAPI schemas and plain-text test suites define boundaries before code is written.
-- **Failure paths are part of the design**: Graceful degradation, circuit breakers, and two-way rollback migrations are mandatory.
-- **Tests and evidence outrank architecture claims**: Multi-language CI matrices and static CodeQL scans gate every change.
-- **Status, limitations, and unresolved decisions remain explicit**: Clear ADRs/PDRs document why decisions were made and their trade-offs.
-- **Zero-trust credential hygiene**: Authentication relies on system credential helpers and ephemeral secrets; zero credentials on disk.
-- **The handoff is part of the implementation**: Standardized Makefiles, health probes (`/healthz`), and reproducible container fixtures ensure anyone can run the systems locally.
 
 ---
 
