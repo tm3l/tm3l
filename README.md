@@ -44,8 +44,6 @@ Every repository in this showcase is continuously audited by an automated compli
 | **STD-009: ADR Decision Lifecycle** | Governance | Formal context, consequence, and alternative decision records | ✅ **Pass** |
 | **STD-010: Reliability Postmortems** | Reliability | Blameless incident analysis & root-cause failure taxonomy | ✅ **Pass** |
 
-> **Fleet Compliance Rating:** 🏆 **Platinum Tier (1150 / 1150 pts · 100%)** verified across all repositories.
-
 ---
 
 ## How I Work
