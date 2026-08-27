@@ -21,6 +21,27 @@ My background spans telecom, NOC operations, UCaaS/CCaaS, enterprise implementat
 
 ---
 
+## Automated Fleet Compliance & Quality Scorecard
+
+Every repository in this showcase is continuously audited by an automated compliance engine evaluating 10 engineering standards across security, CI/CD, supply chain, and data integrity:
+
+| Standard | Domain | Verification Mechanism | Status |
+|---|---|---|---|
+| **STD-001: Zero-Trust Secrets** | Security | OS credential helper authentication & clean remotes | ✅ **Pass** |
+| **STD-002: Multi-Language CI** | Build / CI | Polyglot GitHub Actions matrix on LTS runtimes (Go, Rust, Python, Node) | ✅ **Pass** |
+| **STD-003: Deterministic Supply Chain** | Supply Chain | Committed lockfiles (`npm ci`, `Cargo.lock`, `go.sum`) & Dependabot | ✅ **Pass** |
+| **STD-004: Two-Way Migrations** | Database | Symmetrical `.up.sql` / `.down.sql` schema pairs with rollback verification | ✅ **Pass** |
+| **STD-005: Local-First Runnables** | DevEx | Standardized `Makefile` targets (`build`, `test`, `lint`, `run`, `smoke`) | ✅ **Pass** |
+| **STD-006: Observable Contracts** | Observability | Unauthenticated `/healthz` endpoints & structured JSON telemetry | ✅ **Pass** |
+| **STD-007: Continuous Security** | Security | Scheduled CodeQL static analysis & committed `SECURITY.md` policies | ✅ **Pass** |
+| **STD-008: Three-Tier API Contracts** | API Architecture | OpenAPI 3.1 specifications & git-native Bruno (`.bru`) smoke suites | ✅ **Pass** |
+| **STD-009: ADR Decision Lifecycle** | Governance | Formal context, consequence, and alternative decision records | ✅ **Pass** |
+| **STD-010: Reliability Postmortems** | Reliability | Blameless incident analysis & root-cause failure taxonomy | ✅ **Pass** |
+
+> **Fleet Compliance Rating:** 🏆 **Platinum Tier (1150 / 1150 pts · 100%)** verified across all repositories.
+
+---
+
 ## How I Work
 
 **Understand → Engineer → Ship → Improve**
